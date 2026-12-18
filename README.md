@@ -22,3 +22,4 @@
     pip install -r requirements.txt
    ```
 ## Использованные технологии
+- Python
