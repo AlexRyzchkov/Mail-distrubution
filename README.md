@@ -6,7 +6,8 @@
 
 ## Описание работы программы
 
-    <img width="847" height="39" alt="image" src="https://github.com/user-attachments/assets/422743c8-d327-4f58-9247-84cfcc8a8d28" />
+<img width="847" height="39" alt="image" src="https://github.com/user-attachments/assets/6ba0dcbe-ec41-4470-bf20-b8c3ea8fc1c5" />
+
 
 Программа подставляет в текстовый шаблон актуальные данные пользователя. Затем программа подключается к серверу Яндекс и отправляет письмо адресату.
 ## Пример запуска проекта
